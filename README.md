@@ -38,7 +38,7 @@ and collapse is guaranteed, absent a new anchor, once $\Delta_{PNR} \le 0$. Anch
 
 RICD is stated in two documents that share section numbers, each opening with a short guide, How to Read RICD. The current release is RICD 18.3, reviewed adversarially and frozen; every release since 17.8 is described in the [release history](release_history.md).
 
-- **The Spine** ([`.docx`](<manuscript/RICD 18.3 Spine.docx>), [`.tex`](<manuscript/RICD 18.3 Spine.tex>)): the foundational axioms and the core theory. A general tracker, a collapse-causal tracker (C-CT), uses the Spine alone and has about five to eight free parameters.
+- **The Spine** ([`.docx`](<manuscript/RICD 18.3 Spine.docx>), [`.tex`](<manuscript/RICD 18.3 Spine.tex>)): the foundational axioms and the core theory. A general tracker, a collapse-causal tracker (C-CT), uses the Spine alone, with a suggested eight to twelve mechanism parameters (twelve the guide's upper limit, not a rule).
 - **The Catalog of Mechanisms** ([`.docx`](<manuscript/RICD 18.3 Catalog.docx>), [`.tex`](<manuscript/RICD 18.3 Catalog.tex>)): a manual of edge cases and fixes, for diagnosing a tracker and for building narrow trackers of one cause of divergence, one collapse type or one phase transition of the grid. Each mechanism enters through a Spine extension point and is off by default, and Catalog quantities are estimated one at a time.
 
 The manuscripts mark which results have been tested and which are formalized and awaiting a test.
