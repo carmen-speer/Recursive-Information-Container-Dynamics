@@ -58,6 +58,8 @@ A companion instance register ([`registers/RICD_18.3_companion_citation_register
 
 ## Trackers
 
-- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): U.S. higher education.
-- [RICD-Sound](https://github.com/carmen-speer/RICD-Sound): marine fish stocks.
-- A tracker of nonprofit organizations: not yet built.
+- [RICD-Tell](https://github.com/carmen-speer/RICD-Tell): U.S. higher education, the first C-CT domain test.
+- [RICD-Sound](https://github.com/carmen-speer/RICD-Sound): marine fish stocks, the second.
+- RICD-Trust: nonprofit organizations, the third; not yet built.
+
+The three are one designed test of domain independence, followed by the agent tracker and RICD-World3; the plan, and the wider set of systems RICD can read, are in [future projects](future_projects/README.md).
