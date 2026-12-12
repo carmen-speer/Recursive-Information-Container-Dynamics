@@ -28,4 +28,4 @@ Both trackers, the C-CT and the C-CAT, apply to any system with a boundary, a se
 
 ## In private development
 
-Two further projects draw on RICD and are developed in private repositories, each published when its measurement or coding begins: the Web–Field Model, studies in cognitive science and macroevolutionary theory; and Plurimo, a teaching platform for tutors and independent educators.
+Two further projects draw on RICD and are developed in private repositories, each published when its measurement or coding begins: the Web–Field Model, studies in cognitive science and macroevolutionary theory ([working theory](web_field_model.pdf)); and Plurimo, a teaching platform for tutors and independent educators, which plans to use RICD's mathematics in building its algorithms ([vision document](plurimo_vision_document.pdf)).
