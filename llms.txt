@@ -1,0 +1,33 @@
+# Recursive Information-Container Dynamics (RICD)
+
+> RICD is a formal theory of how any system with a boundary, a self-model and a grid it is coupled to holds together or fails. It is tested one domain at a time through trackers built from it. Current release: RICD 18.3, reviewed adversarially and frozen.
+
+## What RICD is, in plain terms
+
+Recursive Information-Container Dynamics (RICD) is a theory. It explains how any system holds together and how it falls apart. A system stays healthy while its account of itself stays accurate and open: it corrects itself from feedback and takes from what it is coupled to no faster than that can regrow.
+
+RICD compares three readings of a system: what it says about itself (official), what it actually does (operational), and what its messengers report (meta). When those readings drift apart, the system is closing. A closed system has stopped correcting itself from feedback. It then runs up resource debt and slides toward its point of no return.
+
+## The Spine and the Catalog
+
+RICD is written in two documents that share section numbers.
+
+The Spine is the core engine. It holds the axioms and the core quantities: divergence between the three layers, resource debt, coverage and the slide toward break-even, anchors, and the point of no return. A general tracker, the collapse-causal tracker (C-CT), is built from the Spine alone.
+
+The Catalog of Mechanisms is a manual, used two ways: to diagnose a tracker when it misreads a real case, and to build narrow instruments (slides) that measure one mechanism up close. Each Catalog mechanism enters through an extension point in the Spine, is off by default, and is estimated one at a time. A reader uses the Catalog the way a mechanic uses a repair manual: by looking up the mechanism a question needs.
+
+## Trackers built from RICD
+
+The C-CT measures second-order effects on a system's health: divergence, resource debt and the slide toward break-even. It is one tool, run in different domains, with its parameters estimated in each: Tell (U.S. higher education), Sound (fish stocks) and Trust (nonprofit organizations, not yet built) are one test of the C-CT across unlike domains. RICD suggests eight to twelve mechanism parameters for a C-CT, noise terms not counted; twelve is the guide's upper limit, not a rule, and some systems, such as those that are hard to measure, will need more. Anything a domain needs beyond the C-CT's second-order effects is measured with a separate instrument built from the Catalog, which is a test of RICD in its own right under its own protocol. If the C-CT passes in all three domains, the collapse-causal agent tracker (C-CAT), which measures first-order effects, is built and tested in three domains of its own.
+
+Some systems have an anchor: outside support that allows neither extraction nor displacement. An anchor can hold a closed system upright. The system keeps standing while a tracker reads the forces that would collapse it, so the reading shows as distress. When the anchor withdraws or runs out, the system collapses.
+
+## Read first
+- RICD 18.3 Spine (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/manuscript/RICD%2018.3%20Spine.docx, also .tex): the core theory, opening with How to Read RICD.
+- RICD 18.3 Catalog (https://github.com/carmen-speer/Recursive-Information-Container-Dynamics/blob/main/manuscript/RICD%2018.3%20Catalog.docx, also .tex): the manual of mechanisms, consulted by mechanism, never estimated as one model.
+- guides/: how to use RICD in a new domain, starting with guides/introduction.pdf.
+- AGENTS.md: rules for any AI summarizing or reviewing this repository.
+
+## Trackers
+- RICD-Tell: https://github.com/carmen-speer/RICD-Tell (higher education; passed its pre-registered test)
+- RICD-Sound: https://github.com/carmen-speer/RICD-Sound (fish stocks; in construction)
