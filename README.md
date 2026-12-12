@@ -34,6 +34,28 @@ $$\Delta_{PNR}(t) = R_{avail}(t) + A(t) - \delta R(t),$$
 
 and collapse is guaranteed, absent a new anchor, once $\Delta_{PNR} \le 0$. Anchors move the point of no return while the tipping point stays where it is, which is why an anchored system can carry a deficit that would close an unanchored one. Anchoring has been part of the theory since its founding thought experiment, written before any of its mathematics, which defines an anchor as outside support that permits neither extraction nor displacement.
 
+## The C-CT's core parameters
+
+Every collapse-causal tracker draws its mechanism parameters from one core group of twelve. Each tracker estimates the ones its data can identify, and noise terms set by the quality of each data series are not counted. Tell estimates nine: all of the first ten except the feedback correction gain, which its two-channel data cannot identify.
+
+Divergence (FDFM):
+- **κ, official tracking rate:** how fast the official layer follows the operational layer. Near 1 the system's account keeps up with what it does; near 0 the account is shielded from change, the false-stability signature.
+- **γ_F, feedback correction gain:** how strongly the system's state moves to reduce divergence, gated by permeability.
+- **ξ, state volatility:** how fast the underlying operational state moves from period to period.
+- **π_f, boundary permeability:** how much feedback passes through to correct divergence.
+- **κ_m, meta tracking rate:** how fast the meta layer follows the operational layer (to be defined formally in RICD 18.4).
+
+Stress:
+- **λ, stress decay:** how quickly latent stress from unabsorbed divergence fades.
+
+Resources (RICS):
+- **κ_D, cost of divergence:** how much maintaining a divergent account draws on resources, feeding resource debt.
+- **Jump scale of the slide:** the size of sudden losses against steady drift, which makes the drift-versus-shock distinction a fitted quantity (to be defined formally in RICD 18.4).
+
+Adaptive room and collapse:
+- **β_S, β_R and β_H, stress, debt and coverage closure:** how much accumulated stress, resource debt and the slide past break-even each close the system's room to adapt.
+- **κ₄, collapse sharpness:** how sharply that closing room turns into collapse probability.
+
 ## The manuscript
 
 RICD is stated in two documents that share section numbers, each opening with a short guide, How to Read RICD. The current release is RICD 18.3, reviewed adversarially and frozen; every release since 17.8 is described in the [release history](release_history.md).
